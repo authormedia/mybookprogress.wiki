@@ -10,7 +10,36 @@ Let's look at these files individually:
 
 This is the CSS stylesheet which controls the presentation (visual design and layout) of the progress bar and supporting content when your style pack is active. This is the most important file in the Style Pack and is the only file that is **mandatory** to have to create a valid style pack.
 
-In addition to CSS style information for your Style Pack, this stylesheet provides details about the Pack in the form of comments. The stylesheet **must** provide details about the Style Pack in their stylesheet comment  headers, and **no two Style Packs are allowed to have the same details** listed, as this will lead to problems in the Style Pack selector. If you make your own Style Pack by copying an existing one, make sure you change this information first.
+In addition to CSS style information for your Style Pack, this stylesheet provides details about the Pack in the form of comments. The stylesheet **must** provide details about the Style Pack in their stylesheet comment headers, and **no two Style Packs are allowed to have the same details** listed, as this will lead to problems in the Style Pack selector. If you make your own Style Pack by copying an existing one, make sure you change this information first.
+
+Here is an example stylesheet with documenting the header details and the important CSS selectors to override:
+
+    /*
+    Style Pack Name: Example
+    Style Pack URI: http://www.example.com/
+    Description: An example style pack
+    Author: John Smith
+    Author URI: http://www.example.com/johnsmith
+    Version: 1.0.0
+    */
+
+    /* Progress Bars */
+    .mbp-container .mbp-books {} /* The container holding all book details and progress bars */
+    .mbp-container .mbp-book {} /* The container holding an individual book's details and progress bar */
+    .mbp-container .mbp-book .mbp-book-image {} /* The book cover image */
+    .mbp-container .mbp-book .mbp-book-title {} /* The book title */
+    .mbp-container .mbp-book .mbp-book-meta {} /* The container holding extra book details, such as phase and deadline */
+    .mbp-container .mbp-book .mbp-book-progress {} /* The container holding the book progress bar */
+    .mbp-container .mbp-book .mbp-book-progress .mbp-book-progress-barbg {} /* The background displayed behind the progress bar */
+    .mbp-container .mbp-book .mbp-book-progress .mbp-book-progress-bar {} /* The progress bar itself. This will have a percentage width which correlates to the book's actual progress */
+    .mbp-container .mbp-book .mbp-book-progress .mbp-book-progress-label {} /* A label that is displayed upon hovering over the progress bar that displays a numeric value indicating the book's actual progress */
+    
+    /* Subscribe Button and Form */
+    .mbp-container .mbp-subscribe-container {} /* The container holding the subscribe button and form */
+    .mbp-container a.mbp-subscribe {} /* The actual subscribe button */
+    .mbp-container .mbp-subscribe-form {} /* The container holding the subscribe form */
+    .mbp-container .mbp-subscribe-form .mbp-subscribe-email {} /* The subscribe form email field */
+    .mbp-container .mbp-subscribe-form .mbp-subscribe-submit {} /* The subscribe form submit button */
 
 ### 2. The JavaScript (style.js)
 
