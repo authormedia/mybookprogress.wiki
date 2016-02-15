@@ -50,3 +50,7 @@ If present, this JavaScript file will be included on the user's frontend pages w
 ### 3. A Preview Image (preview.jpg)
 
 It is highly recommended that you include an image file that shows a preview of what your Style Pack looks like, which will be displayed on the Style Pack selector in the MyBookProgress Style tab. This image should be 300 pixels wide and 225 pixels high, and does not have to be a .jpg, any standard web image format will work.
+
+## Packaging your Style Pack
+
+In order to distribute your Style Pack in a way that can be used with the MyBookProgress Style Pack Uploader, you will need to package your Style Pack. A Style Pack package is just a regular .ZIP file which you can create with any number of free tools, such as [7zip](http://www.7-zip.org/). However it is important to know that the Style Pack files (described above) **must be contained DIRECTLY in the root of the zip file**. If these files are contained in a folder inside the zip file, the Style Pack will not be extracted correctly. If you are having trouble getting your Style Pack to work with the Style Pack Uploader, this is the first thing to check.
