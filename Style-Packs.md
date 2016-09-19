@@ -54,3 +54,9 @@ It is highly recommended that you include an image file that shows a preview of 
 ## Packaging your Style Pack
 
 In order to distribute your Style Pack in a way that can be used with the MyBookProgress Style Pack Uploader, you will need to package your Style Pack. A Style Pack package is just a regular .ZIP file which you can create with any number of free tools, such as [7zip](http://www.7-zip.org/). However it is important to know that the Style Pack files (described above) **must be contained DIRECTLY in the root of the zip file**. If these files are contained in a folder inside the zip file, the Style Pack will not be extracted correctly. If you are having trouble getting your Style Pack to work with the Style Pack Uploader, this is the first thing to check.
+
+## General Guidelines
+* Be sure to test any text areas your design with the values 0% and 100%. It's easy to make text areas that overflow at 100%.
+* The subscribe button is part of the progress bar style. It's not required that you create a custom styling for it, but it's *highly* recommended.
+* Test your theme on a variety of colored backgrounds. It's not going to look great with every color of background, but it should look acceptable on most.
+* It's recommended that if your style supports the custom bar color system, that the preview display the style with the bar color set to `#CB3301`. (See built in styles for examples)
